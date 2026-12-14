@@ -1,0 +1,24 @@
+{
+  "name": "Amelie's World — Construa com blocos",
+  "short_name": "Amelie's World",
+  "description": "Jogo de blocos com modos Sobrevivência e Criativo. Funciona offline no celular e no PC.",
+  "lang": "pt-BR",
+  "id": "./",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#2a1f15",
+  "theme_color": "#2b1d0e",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "icons/screenshot-wide.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Amelie's World" },
+    { "src": "icons/screenshot-narrow.jpg", "sizes": "720x1280", "type": "image/jpeg", "form_factor": "narrow", "label": "Amelie's World no celular" }
+  ]
+}
